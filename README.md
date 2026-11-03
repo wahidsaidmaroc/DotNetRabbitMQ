@@ -2,6 +2,8 @@
 
 > Deux applications console .NET 10 communiquant via **RabbitMQ** : un **Producer** qui envoie des messages et un **Consumer** qui les reçoit et les traite.
 
+Pour une premiere demo minimale avec des messages texte, voir [Demo1](Demo1/README.md).
+
 ---
 
 ## Table des matières
